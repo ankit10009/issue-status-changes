@@ -1,0 +1,76 @@
+[
+  {
+    "issue_key": "ABC-1",
+    "status": "Pending Info",
+    "issue_creation_date": "2024-02-21T09:00:00",
+    "status_changes": [
+      {
+        "status_change_date": "2024-02-21T10:00:00",
+        "old_status": "Entry",
+        "new_status": "Pending Info",
+        "time_taken_seconds": 3600
+      },
+      {
+        "status_change_date": "2024-02-21T11:00:00",
+        "old_status": "Pending Info",
+        "new_status": "In Progress",
+        "time_taken_seconds": 7200
+      },
+      {
+        "status_change_date": "2024-02-21T13:00:00",
+        "old_status": "In Progress",
+        "new_status": "Ready for Review",
+        "time_taken_seconds": 10800
+      },
+      {
+        "status_change_date": "2024-02-21T16:00:00",
+        "old_status": "Ready for Review",
+        "new_status": "Review In Progress",
+        "time_taken_seconds": 14400
+      },
+      {
+        "status_change_date": "2024-02-21T20:00:00",
+        "old_status": "Review In Progress",
+        "new_status": "Reopened",
+        "time_taken_seconds": 18000
+      },
+      {
+        "status_change_date": "2024-02-22T01:00:00",
+        "old_status": "Reopened",
+        "new_status": "Approved",
+        "time_taken_seconds": 21600
+      },
+      {
+        "status_change_date": "2024-02-22T07:00:00",
+        "old_status": "Approved",
+        "new_status": "Deployed",
+        "time_taken_seconds": 25200
+      },
+      {
+        "status_change_date": "2024-02-22T14:00:00",
+        "old_status": "Deployed",
+        "new_status": "Closed",
+        "time_taken_seconds": 28800
+      }
+    ]
+  },
+  {
+    "issue_key": "ABC-2",
+    "status": "In Progress",
+    "issue_creation_date": "2024-02-22T09:00:00",
+    "status_changes": [
+      {
+        "status_change_date": "2024-02-22T10:00:00",
+        "old_status": "Entry",
+        "new_status": "Pending Info",
+        "time_taken_seconds": 3600
+      },
+      {
+        "status_change_date": "2024-02-22T11:00:00",
+        "old_status": "Pending Info",
+        "new_status": "In Progress",
+        "time_taken_seconds": 7200
+      }
+    ]
+  }
+]

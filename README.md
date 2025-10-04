@@ -1,15 +1,19 @@
 # Issue Tracker Dashboard
 
-A modern Next.js application for tracking and analyzing time spent on issues across different statuses. Built with TypeScript, Tailwind CSS, and modern React patterns.
+A modern Next.js application for tracking and analyzing time spent on issues across different statuses. Built with TypeScript, Tailwind CSS, and modern React patterns. **Now with REST API integration!**
 
 ## Features
 
+- **REST API Integration**: Fetch issues data from external API endpoints
+- **Project Key Support**: Load issues by project key with validation
 - **Issue Filtering**: Filter issues by key and status
 - **Time Analysis**: View time spent in days, hours, and minutes for each status
 - **Status Tracking**: Track multiple occurrences of the same status
 - **Statistics Dashboard**: Overview of total time, average time per issue, and most common statuses
 - **Responsive Design**: Mobile-first design with modern UI/UX
 - **Real-time Filtering**: Instant search and filter results
+- **Error Handling**: Comprehensive error handling for API failures
+- **Loading States**: Beautiful loading indicators and refresh functionality
 
 ## Getting Started
 
@@ -27,13 +31,27 @@ A modern Next.js application for tracking and analyzing time spent on issues acr
    npm install
    ```
 
-3. Run the development server:
+3. Configure API endpoint (optional):
+   Create a `.env.local` file:
+
+   ```bash
+   NEXT_PUBLIC_API_BASE_URL=http://localhost:8080/api
+   NEXT_PUBLIC_DEFAULT_PROJECT_KEY=ABC
+   ```
+
+4. Start the mock API server (for testing):
+
+   ```bash
+   npm run mock-api
+   ```
+
+5. Run the development server:
 
    ```bash
    npm run dev
    ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+6. Open [http://localhost:3000](http://localhost:3000) in your browser
 
 ### Building for Production
 
@@ -42,9 +60,40 @@ npm run build
 npm start
 ```
 
+## API Integration
+
+The application now fetches data from a REST API endpoint instead of local JSON files.
+
+### API Endpoint
+
+- **URL**: `{API_BASE_URL}/issues?projectKey={PROJECT_KEY}`
+- **Method**: GET
+- **Parameters**:
+  - `projectKey` (required): The project key to fetch issues for
+
+### Environment Variables
+
+Configure the API endpoint using environment variables:
+
+```bash
+# .env.local
+NEXT_PUBLIC_API_BASE_URL=http://localhost:8080/api
+NEXT_PUBLIC_DEFAULT_PROJECT_KEY=ABC
+```
+
+### Mock API Server
+
+For testing purposes, a mock API server is included:
+
+```bash
+npm run mock-api
+```
+
+This starts a server on `http://localhost:8080` that serves sample data.
+
 ## Data Structure
 
-The application expects JSON data with the following structure:
+The API should return JSON data with the following structure:
 
 ```json
 [
